@@ -1,0 +1,9 @@
+{
+  "name": "sparlex before base",
+  "symbol": "spx",
+  "image": "https://gateway.irys.xyz/CRi5tw4JyM4GGjYb9LDempmUhj5WbD4EoptR98XphLm7",
+  "description": "sparlex level 1",
+  "attributes": [
+    { "trait_type": "level", "value": "1" }
+  ]
+}

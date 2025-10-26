@@ -1,0 +1,9 @@
+{
+  "name": "sparlex after base",
+  "symbol": "spx",
+  "image": "https://gateway.irys.xyz/23AYkQdrBcrF3pdUZ77nLFKhUKr4hyEuJNky1pjGceJM",
+  "description": "sparlex after base",
+  "attributes": [
+    { "trait_type": "after", "value": "base" }
+  ]
+}
